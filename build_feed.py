@@ -14,20 +14,35 @@ from email.utils import format_datetime
 from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
-LANG = "E"            # jw.org language code (E = English)
 MONTHS_BACK = 3       # how far back to look for issues not seen before
 MONTHS_AHEAD = 9      # issues are posted months before their cover date
 
-# pub: jw.org's code. since: oldest issue to include when a feed is first built.
+# pub, lang: jw.org's codes (E = English, F = French). since: oldest issue to include when a feed is first built.
 # keep: how many issues stay in the feed; older ones drop out.
 FEEDS = [
-    {"pub": "w", "name": "watchtower-study-en", "since": "202609", "keep": 18,
+    {"pub": "w", "lang": "E", "name": "watchtower-study-en", "since": "202609", "keep": 18,
      "title": "JW: Watchtower (Study) English"},
-    {"pub": "wp", "name": "watchtower-public-en", "since": "202201", "keep": 18,
+    {"pub": "w", "lang": "F", "name": "watchtower-study-fr", "since": "202609", "keep": 18,
+     "title": "JW: Tour de Garde (Étude) Français"},
+    {"pub": "wp", "lang": "E", "name": "watchtower-public-en", "since": "202201", "keep": 18,
      "title": "JW: Watchtower (Public) English"},
-    {"pub": "g", "name": "awake-en", "since": "202201", "keep": 18,
+    {"pub": "g", "lang": "E", "name": "awake-en", "since": "202201", "keep": 18,
      "title": "JW: Awake! English"},
 ]
+
+# Wording for each language. months: names for the article descriptions.
+TEXT = {
+    "E": {"code": "en", "item": "{month} {year} issue, article {track}",
+          "about": "Unofficial personal feed. Links to audio hosted on jw.org.",
+          "author": "Unofficial; audio from jw.org",
+          "months": "January February March April May June July August September "
+                    "October November December".split()},
+    "F": {"code": "fr", "item": "Numéro de {month} {year}, article {track}",
+          "about": "Flux personnel non officiel. Liens vers les fichiers audio de jw.org.",
+          "author": "Non officiel ; audio de jw.org",
+          "months": "janvier février mars avril mai juin juillet août septembre "
+                    "octobre novembre décembre".split()},
+}
 
 API = ("https://b.jw-cdn.org/apis/pub-media/GETPUBMEDIALINKS?output=json&pub={pub}"
        "&issue={issue}&fileformat=MP3&alllangs=0&langwritten={lang}&txtCMSLang={lang}")
@@ -36,14 +51,14 @@ SITE = "https://personal-rss.github.io/feeds/"
 ALLOWED_HOSTS = ("jw.org", "jw-cdn.org")  # jw.org's own servers
 
 
-def fetch_issue(pub, issue):
+def fetch_issue(pub, lang, issue):
     """Return the MP3 list for an issue, or [] if it isn't posted yet."""
-    req = urllib.request.Request(API.format(pub=pub, issue=issue, lang=LANG),
+    req = urllib.request.Request(API.format(pub=pub, issue=issue, lang=lang),
                                  headers={"User-Agent": "personal-podcast-feed/1.0"})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
-                return json.load(r)["files"][LANG]["MP3"]
+                return json.load(r)["files"][lang]["MP3"]
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return []
@@ -76,12 +91,12 @@ def issues_to_check(now, since, known):
 
 def update_episodes(feed, episodes, now):
     """Return this feed's episodes, refreshed from jw.org."""
-    pub = feed["pub"]
+    pub, lang = feed["pub"], feed["lang"]
     first_run = not episodes
     known = {e["issue"] for e in episodes.values()}
     found = 0
     for issue in issues_to_check(now, feed["since"], known):
-        tracks = [t for t in fetch_issue(pub, issue)
+        tracks = [t for t in fetch_issue(pub, lang, issue)
                   if t.get("track") and t["file"]["url"].endswith(".mp3")]
         found += len(tracks)
         if not tracks:
@@ -97,7 +112,7 @@ def update_episodes(feed, episodes, now):
         count = max(t["track"] for t in tracks)
         for t in tracks:
             check_url(t["file"]["url"])
-            key = f"{pub}_{LANG}_{issue}_{t['track']:02d}"
+            key = f"{pub}_{lang}_{issue}_{t['track']:02d}"
             old = episodes.get(key, {})
             published = old.get("published") or (
                 base - timedelta(minutes=count - t["track"])).isoformat()
@@ -112,12 +127,14 @@ def update_episodes(feed, episodes, now):
 
 
 def feed_xml(feed, episodes):
+    text = TEXT[feed["lang"]]
     items = []
     for key, e in sorted(episodes.items(), key=lambda kv: kv[1]["published"], reverse=True):
-        month = datetime.strptime(e["issue"], "%Y%m").strftime("%B %Y")
+        about = text["item"].format(month=text["months"][int(e["issue"][4:]) - 1],
+                                    year=e["issue"][:4], track=e["track"])
         items.append(f"""  <item>
     <title>{escape(e['title'])}</title>
-    <description>{month} issue, article {e['track']}</description>
+    <description>{escape(about)}</description>
     <guid isPermaLink="false">{key}</guid>
     <pubDate>{format_datetime(datetime.fromisoformat(e['published']))}</pubDate>
     <enclosure url={quoteattr(e['url'])} length="{e['size']}" type="audio/mpeg"/>
@@ -128,9 +145,9 @@ def feed_xml(feed, episodes):
 <channel>
   <title>{escape(feed['title'])}</title>
   <link>https://www.jw.org/en/library/magazines/</link>
-  <description>Unofficial personal feed. Links to audio hosted on jw.org.</description>
-  <language>en</language>
-  <itunes:author>Unofficial; audio from jw.org</itunes:author>
+  <description>{escape(text['about'])}</description>
+  <language>{text['code']}</language>
+  <itunes:author>{escape(text['author'])}</itunes:author>
   <itunes:image href="{SITE}{feed['name']}.png"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
@@ -145,7 +162,7 @@ def main():
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     updated = {}
     for feed in FEEDS:
-        prefix = f"{feed['pub']}_{LANG}_"
+        prefix = f"{feed['pub']}_{feed['lang']}_"
         mine = {k: e for k, e in state.items() if k.startswith(prefix)}
         updated[feed["name"]] = update_episodes(feed, mine, now)
 
