@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>JW: Tour de Garde (Étude) Français</title>
+  <link>https://www.jw.org/en/library/magazines/</link>
+  <description>Flux personnel non officiel. Liens vers les fichiers audio de jw.org.</description>
+  <language>fr</language>
+  <itunes:author>Non officiel ; audio de jw.org</itunes:author>
+  <itunes:image href="https://personal-rss.github.io/feeds/watchtower-study-fr.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Comme Stéphanas, rassure tes frères et sœurs</title>
+    <description>Numéro de mars 2027, article 6</description>
+    <guid isPermaLink="false">w_F_202703_06</guid>
+    <pubDate>Fri, 04 Dec 2026 08:26:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d680464/1/o/w_F_202703_06.mp3" length="1069712" type="audio/mpeg"/>
+    <itunes:duration>86</itunes:duration>
+  </item>
+  <item>
+    <title>Comment Jéhovah utilise son esprit (31 mai - 6 juin)</title>
+    <description>Numéro de mars 2027, article 5</description>
+    <guid isPermaLink="false">w_F_202703_05</guid>
+    <pubDate>Fri, 04 Dec 2026 08:25:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/a1ef28c/1/o/w_F_202703_05.mp3" length="16078709" type="audio/mpeg"/>
+    <itunes:duration>1335</itunes:duration>
+  </item>
+  <item>
+    <title>Jeunes, comment pouvez-vous louer Jéhovah ? (24-30 mai)</title>
+    <description>Numéro de mars 2027, article 4</description>
+    <guid isPermaLink="false">w_F_202703_04</guid>
+    <pubDate>Fri, 04 Dec 2026 08:24:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d5e4746/1/o/w_F_202703_04.mp3" length="15359778" type="audio/mpeg"/>
+    <itunes:duration>1272</itunes:duration>
+  </item>
+  <item>
+    <title>Parents, protégez l’« héritage de Jéhovah » (17-23 mai)</title>
+    <description>Numéro de mars 2027, article 3</description>
+    <guid isPermaLink="false">w_F_202703_03</guid>
+    <pubDate>Fri, 04 Dec 2026 08:23:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/f5aaae7/1/o/w_F_202703_03.mp3" length="18060994" type="audio/mpeg"/>
+    <itunes:duration>1495</itunes:duration>
+  </item>
+  <item>
+    <title>Du soutien dans la maladie (10-16 mai)</title>
+    <description>Numéro de mars 2027, article 2</description>
+    <guid isPermaLink="false">w_F_202703_02</guid>
+    <pubDate>Fri, 04 Dec 2026 08:22:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/5f25369/1/o/w_F_202703_02.mp3" length="16015062" type="audio/mpeg"/>
+    <itunes:duration>1328</itunes:duration>
+  </item>
+  <item>
+    <title>« Ne te vexe pas pour un rien » (3-9 mai)</title>
+    <description>Numéro de mars 2027, article 1</description>
+    <guid isPermaLink="false">w_F_202703_01</guid>
+    <pubDate>Fri, 04 Dec 2026 08:21:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/318bc7/1/o/w_F_202703_01.mp3" length="16199142" type="audio/mpeg"/>
+    <itunes:duration>1343</itunes:duration>
+  </item>
+  <item>
+    <title>« Je ne pouvais pas faire ça ! »</title>
+    <description>Numéro de février 2027, article 7</description>
+    <guid isPermaLink="false">w_F_202702_07</guid>
+    <pubDate>Wed, 04 Nov 2026 15:37:48 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/43ef49f/1/o/w_F_202702_07.mp3" length="1242667" type="audio/mpeg"/>
+    <itunes:duration>101</itunes:duration>
+  </item>
+  <item>
+    <title>Questions des lecteurs</title>
+    <description>Numéro de février 2027, article 6</description>
+    <guid isPermaLink="false">w_F_202702_06</guid>
+    <pubDate>Wed, 04 Nov 2026 15:36:48 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/aa94342/1/o/w_F_202702_06.mp3" length="4261747" type="audio/mpeg"/>
+    <itunes:duration>350</itunes:duration>
+  </item>
+  <item>
+    <title>Qu’est-ce qui m’empêche de me faire baptiser ? (26 avril – 2 mai)</title>
+    <description>Numéro de février 2027, article 5</description>
+    <guid isPermaLink="false">w_F_202702_05</guid>
+    <pubDate>Wed, 04 Nov 2026 15:35:48 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/6933a86/2/o/w_F_202702_05.mp3" length="14467823" type="audio/mpeg"/>
+    <itunes:duration>1197</itunes:duration>
+  </item>
+  <item>
+    <title>Cherche des occasions de féliciter les autres (19-25 avril)</title>
+    <description>Numéro de février 2027, article 4</description>
+    <guid isPermaLink="false">w_F_202702_04</guid>
+    <pubDate>Wed, 04 Nov 2026 15:34:48 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/4bebe72/1/o/w_F_202702_04.mp3" length="13920061" type="audio/mpeg"/>
+    <itunes:duration>1154</itunes:duration>
+  </item>
+  <item>
+    <title>Le rétablissement de toutes choses (12-18 avril)</title>
+    <description>Numéro de février 2027, article 3</description>
+    <guid isPermaLink="false">w_F_202702_03</guid>
+    <pubDate>Wed, 04 Nov 2026 15:33:48 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/49d8951/1/o/w_F_202702_03.mp3" length="17945692" type="audio/mpeg"/>
+    <itunes:duration>1489</itunes:duration>
+  </item>
+  <item>
+    <title>Les différentes sortes de prophéties</title>
+    <description>Numéro de février 2027, article 2</description>
+    <guid isPermaLink="false">w_F_202702_02</guid>
+    <pubDate>Wed, 04 Nov 2026 15:32:48 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/fbdf522/2/o/w_F_202702_02.mp3" length="7002399" type="audio/mpeg"/>
+    <itunes:duration>578</itunes:duration>
+  </item>
+  <item>
+    <title>« Je vais [te] rétablir » (5-11 avril)</title>
+    <description>Numéro de février 2027, article 1</description>
+    <guid isPermaLink="false">w_F_202702_01</guid>
+    <pubDate>Wed, 04 Nov 2026 15:31:48 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/3cf6a48/1/o/w_F_202702_01.mp3" length="16730918" type="audio/mpeg"/>
+    <itunes:duration>1387</itunes:duration>
+  </item>
+  <item>
+    <title>Accorde de la valeur au rôle que jouent les femmes de foi</title>
+    <description>Numéro de janvier 2027, article 6</description>
+    <guid isPermaLink="false">w_F_202701_06</guid>
+    <pubDate>Thu, 01 Oct 2026 15:50:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/5f28d6/1/o/w_F_202701_06.mp3" length="1206392" type="audio/mpeg"/>
+    <itunes:duration>98</itunes:duration>
+  </item>
+  <item>
+    <title>Vois les femmes comme Jéhovah les voit (29 mars – 4 avril)</title>
+    <description>Numéro de janvier 2027, article 5</description>
+    <guid isPermaLink="false">w_F_202701_05</guid>
+    <pubDate>Thu, 01 Oct 2026 15:49:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/af3620/1/o/w_F_202701_05.mp3" length="14363053" type="audio/mpeg"/>
+    <itunes:duration>1190</itunes:duration>
+  </item>
+  <item>
+    <title>« Imite ce qui est bien » (22-28 mars)</title>
+    <description>Numéro de janvier 2027, article 4</description>
+    <guid isPermaLink="false">w_F_202701_04</guid>
+    <pubDate>Thu, 01 Oct 2026 15:48:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/37e5779/1/o/w_F_202701_04.mp3" length="15760099" type="audio/mpeg"/>
+    <itunes:duration>1307</itunes:duration>
+  </item>
+  <item>
+    <title>Sois-en toujours sûr : Jéhovah te soutiendra (15-21 mars)</title>
+    <description>Numéro de janvier 2027, article 3</description>
+    <guid isPermaLink="false">w_F_202701_03</guid>
+    <pubDate>Thu, 01 Oct 2026 15:47:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/6b5f894/1/o/w_F_202701_03.mp3" length="16251903" type="audio/mpeg"/>
+    <itunes:duration>1349</itunes:duration>
+  </item>
+  <item>
+    <title>Ce que notre assistance aux réunions révèle sur nous (reprise, 2019) (8-14 mars)</title>
+    <description>Numéro de janvier 2027, article 2</description>
+    <guid isPermaLink="false">w_F_202701_02</guid>
+    <pubDate>Thu, 01 Oct 2026 15:46:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/485870/1/o/w_F_202701_02.mp3" length="13757171" type="audio/mpeg"/>
+    <itunes:duration>1139</itunes:duration>
+  </item>
+  <item>
+    <title>Ce qu’un repas simple nous apprend sur un Roi céleste (reprise, 2019) (1er-7 mars)</title>
+    <description>Numéro de janvier 2027, article 1</description>
+    <guid isPermaLink="false">w_F_202701_01</guid>
+    <pubDate>Thu, 01 Oct 2026 15:45:55 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/b6f256/1/o/w_F_202701_01.mp3" length="14864228" type="audio/mpeg"/>
+    <itunes:duration>1233</itunes:duration>
+  </item>
+  <item>
+    <title>« Si possible, […] vivez en paix avec tous les hommes »</title>
+    <description>Numéro de décembre 2026, article 8</description>
+    <guid isPermaLink="false">w_F_202612_08</guid>
+    <pubDate>Mon, 07 Sep 2026 13:27:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/a554be/1/o/w_F_202612_08.mp3" length="1113849" type="audio/mpeg"/>
+    <itunes:duration>90</itunes:duration>
+  </item>
+  <item>
+    <title>Trois astuces qui t’aideront à prier longuement</title>
+    <description>Numéro de décembre 2026, article 7</description>
+    <guid isPermaLink="false">w_F_202612_07</guid>
+    <pubDate>Mon, 07 Sep 2026 13:26:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/72a0c5/1/o/w_F_202612_07.mp3" length="3080385" type="audio/mpeg"/>
+    <itunes:duration>252</itunes:duration>
+  </item>
+  <item>
+    <title>Les bienfaits des moments de solitude</title>
+    <description>Numéro de décembre 2026, article 6</description>
+    <guid isPermaLink="false">w_F_202612_06</guid>
+    <pubDate>Mon, 07 Sep 2026 13:25:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/6f1cfe/1/o/w_F_202612_06.mp3" length="4637036" type="audio/mpeg"/>
+    <itunes:duration>382</itunes:duration>
+  </item>
+  <item>
+    <title>T’en souviens-tu ?</title>
+    <description>Numéro de décembre 2026, article 5</description>
+    <guid isPermaLink="false">w_F_202612_05</guid>
+    <pubDate>Mon, 07 Sep 2026 13:24:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d8374c5/1/o/w_F_202612_05.mp3" length="4254673" type="audio/mpeg"/>
+    <itunes:duration>351</itunes:duration>
+  </item>
+  <item>
+    <title>Prépare-toi dès maintenant à ce que ta neutralité soit mise à l’épreuve (22-28 février)</title>
+    <description>Numéro de décembre 2026, article 4</description>
+    <guid isPermaLink="false">w_F_202612_04</guid>
+    <pubDate>Mon, 07 Sep 2026 13:23:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/520dae/1/o/w_F_202612_04.mp3" length="21462069" type="audio/mpeg"/>
+    <itunes:duration>1783</itunes:duration>
+  </item>
+  <item>
+    <title>Comme Jésus, prends parti pour le royaume de Dieu, l’unique solution (15-21 février)</title>
+    <description>Numéro de décembre 2026, article 3</description>
+    <guid isPermaLink="false">w_F_202612_03</guid>
+    <pubDate>Mon, 07 Sep 2026 13:22:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e533732/1/o/w_F_202612_03.mp3" length="16391372" type="audio/mpeg"/>
+    <itunes:duration>1359</itunes:duration>
+  </item>
+  <item>
+    <title>Fixe tes yeux « sur les choses qui ne se voient pas » (8-14 février)</title>
+    <description>Numéro de décembre 2026, article 2</description>
+    <guid isPermaLink="false">w_F_202612_02</guid>
+    <pubDate>Mon, 07 Sep 2026 13:21:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/7f78377/1/o/w_F_202612_02.mp3" length="15337190" type="audio/mpeg"/>
+    <itunes:duration>1272</itunes:duration>
+  </item>
+  <item>
+    <title>Te vois-tu comme Jéhovah te voit ? (1er-7 février)</title>
+    <description>Numéro de décembre 2026, article 1</description>
+    <guid isPermaLink="false">w_F_202612_01</guid>
+    <pubDate>Mon, 07 Sep 2026 13:20:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/a47332/1/o/w_F_202612_01.mp3" length="19275630" type="audio/mpeg"/>
+    <itunes:duration>1602</itunes:duration>
+  </item>
+  <item>
+    <title>Tire pleinement profit de nos vidéos</title>
+    <description>Numéro de novembre 2026, article 8</description>
+    <guid isPermaLink="false">w_F_202611_08</guid>
+    <pubDate>Mon, 31 Aug 2026 12:18:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/efa56b7/1/o/w_F_202611_08.mp3" length="1122460" type="audio/mpeg"/>
+    <itunes:duration>91</itunes:duration>
+  </item>
+  <item>
+    <title>Apprécie la diversité des frères et sœurs de ton assemblée</title>
+    <description>Numéro de novembre 2026, article 7</description>
+    <guid isPermaLink="false">w_F_202611_07</guid>
+    <pubDate>Mon, 31 Aug 2026 12:17:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/de277db/1/o/w_F_202611_07.mp3" length="5024542" type="audio/mpeg"/>
+    <itunes:duration>413</itunes:duration>
+  </item>
+  <item>
+    <title>Le savais-tu ?</title>
+    <description>Numéro de novembre 2026, article 6</description>
+    <guid isPermaLink="false">w_F_202611_06</guid>
+    <pubDate>Mon, 31 Aug 2026 12:16:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/ad08dd/2/o/w_F_202611_06.mp3" length="2528369" type="audio/mpeg"/>
+    <itunes:duration>205</itunes:duration>
+  </item>
+  <item>
+    <title>Comment cultiver le contentement en période de difficultés économiques</title>
+    <description>Numéro de novembre 2026, article 5</description>
+    <guid isPermaLink="false">w_F_202611_05</guid>
+    <pubDate>Mon, 31 Aug 2026 12:15:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/4920a1/1/o/w_F_202611_05.mp3" length="7940983" type="audio/mpeg"/>
+    <itunes:duration>656</itunes:duration>
+  </item>
+  <item>
+    <title>Cultive de solides amitiés avec tes frères et sœurs (25-31 janvier)</title>
+    <description>Numéro de novembre 2026, article 4</description>
+    <guid isPermaLink="false">w_F_202611_04</guid>
+    <pubDate>Mon, 31 Aug 2026 12:14:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/be5207/1/o/w_F_202611_04.mp3" length="16593104" type="audio/mpeg"/>
+    <itunes:duration>1376</itunes:duration>
+  </item>
+  <item>
+    <title>Renforce ton amitié avec Jéhovah et Jésus (18-24 janvier)</title>
+    <description>Numéro de novembre 2026, article 3</description>
+    <guid isPermaLink="false">w_F_202611_03</guid>
+    <pubDate>Mon, 31 Aug 2026 12:13:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e28372/1/o/w_F_202611_03.mp3" length="14206250" type="audio/mpeg"/>
+    <itunes:duration>1179</itunes:duration>
+  </item>
+  <item>
+    <title>Des bergers qui « prennent vraiment soin » des brebis (11-17 janvier)</title>
+    <description>Numéro de novembre 2026, article 2</description>
+    <guid isPermaLink="false">w_F_202611_02</guid>
+    <pubDate>Mon, 31 Aug 2026 12:12:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/6824f0/1/o/w_F_202611_02.mp3" length="17783377" type="audio/mpeg"/>
+    <itunes:duration>1476</itunes:duration>
+  </item>
+  <item>
+    <title>Pour plaire à Jéhovah, continue d’éduquer ta conscience (4-10 janvier)</title>
+    <description>Numéro de novembre 2026, article 1</description>
+    <guid isPermaLink="false">w_F_202611_01</guid>
+    <pubDate>Mon, 31 Aug 2026 12:11:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/8ea5a6/1/o/w_F_202611_01.mp3" length="15119086" type="audio/mpeg"/>
+    <itunes:duration>1255</itunes:duration>
+  </item>
+  <item>
+    <title>Jéhovah récompense la foi</title>
+    <description>Numéro de octobre 2026, article 7</description>
+    <guid isPermaLink="false">w_F_202610_07</guid>
+    <pubDate>Tue, 07 Jul 2026 08:06:51 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/9a8317/1/o/w_F_202610_07.mp3" length="873548" type="audio/mpeg"/>
+    <itunes:duration>105</itunes:duration>
+  </item>
+  <item>
+    <title>Bâtis ta foi sur un fondement solide</title>
+    <description>Numéro de octobre 2026, article 6</description>
+    <guid isPermaLink="false">w_F_202610_06</guid>
+    <pubDate>Tue, 07 Jul 2026 08:05:51 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/16d1f5/1/o/w_F_202610_06.mp3" length="3577799" type="audio/mpeg"/>
+    <itunes:duration>442</itunes:duration>
+  </item>
+  <item>
+    <title>Examine les Écritures chaque jour (28 décembre – 3 janvier)</title>
+    <description>Numéro de octobre 2026, article 5</description>
+    <guid isPermaLink="false">w_F_202610_05</guid>
+    <pubDate>Tue, 07 Jul 2026 08:04:51 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/54b1ac/1/o/w_F_202610_05.mp3" length="12312770" type="audio/mpeg"/>
+    <itunes:duration>1531</itunes:duration>
+  </item>
+  <item>
+    <title>Ensemble, nous « pouvons résister » (21-27 décembre)</title>
+    <description>Numéro de octobre 2026, article 4</description>
+    <guid isPermaLink="false">w_F_202610_04</guid>
+    <pubDate>Tue, 07 Jul 2026 08:03:51 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/43aa6f9/1/o/w_F_202610_04.mp3" length="12864992" type="audio/mpeg"/>
+    <itunes:duration>1599</itunes:duration>
+  </item>
+  <item>
+    <title>Tu participes à l’accomplissement de miracles : chéris cet honneur ! (14-20 décembre)</title>
+    <description>Numéro de octobre 2026, article 3</description>
+    <guid isPermaLink="false">w_F_202610_03</guid>
+    <pubDate>Tue, 07 Jul 2026 08:02:51 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d5e7c8a/1/o/w_F_202610_03.mp3" length="11531810" type="audio/mpeg"/>
+    <itunes:duration>1432</itunes:duration>
+  </item>
+  <item>
+    <title>Montre-toi reconnaissant : pourquoi et comment (7-13 décembre)</title>
+    <description>Numéro de octobre 2026, article 2</description>
+    <guid isPermaLink="false">w_F_202610_02</guid>
+    <pubDate>Tue, 07 Jul 2026 08:01:51 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e9fdbcf/1/o/w_F_202610_02.mp3" length="10364073" type="audio/mpeg"/>
+    <itunes:duration>1288</itunes:duration>
+  </item>
+  <item>
+    <title>1926 : Il y a cent ans</title>
+    <description>Numéro de octobre 2026, article 1</description>
+    <guid isPermaLink="false">w_F_202610_01</guid>
+    <pubDate>Tue, 07 Jul 2026 08:00:51 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/6628d8/1/o/w_F_202610_01.mp3" length="7030618" type="audio/mpeg"/>
+    <itunes:duration>868</itunes:duration>
+  </item>
+  <item>
+    <title>« Que la paix du Christ règne dans vos cœurs »</title>
+    <description>Numéro de septembre 2026, article 6</description>
+    <guid isPermaLink="false">w_F_202609_06</guid>
+    <pubDate>Wed, 03 Jun 2026 17:55:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/c97e18e/1/o/w_F_202609_06.mp3" length="831503" type="audio/mpeg"/>
+    <itunes:duration>100</itunes:duration>
+  </item>
+  <item>
+    <title>Rejette l’« esprit du monde » (30 novembre – 6 décembre)</title>
+    <description>Numéro de septembre 2026, article 5</description>
+    <guid isPermaLink="false">w_F_202609_05</guid>
+    <pubDate>Wed, 03 Jun 2026 17:54:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/5ebbc00/1/o/w_F_202609_05.mp3" length="9518507" type="audio/mpeg"/>
+    <itunes:duration>1182</itunes:duration>
+  </item>
+  <item>
+    <title>La prêtrise révèle l’amour de Jéhovah (23-29 novembre)</title>
+    <description>Numéro de septembre 2026, article 4</description>
+    <guid isPermaLink="false">w_F_202609_04</guid>
+    <pubDate>Wed, 03 Jun 2026 17:53:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/78f8322/1/o/w_F_202609_04.mp3" length="11493765" type="audio/mpeg"/>
+    <itunes:duration>1430</itunes:duration>
+  </item>
+  <item>
+    <title>Nous prêchons dans « toutes les langues des nations » (16-22 novembre)</title>
+    <description>Numéro de septembre 2026, article 3</description>
+    <guid isPermaLink="false">w_F_202609_03</guid>
+    <pubDate>Wed, 03 Jun 2026 17:52:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/28af6d0/1/o/w_F_202609_03.mp3" length="11171129" type="audio/mpeg"/>
+    <itunes:duration>1387</itunes:duration>
+  </item>
+  <item>
+    <title>Comment acquérir un « cœur obéissant » (9-15 novembre)</title>
+    <description>Numéro de septembre 2026, article 2</description>
+    <guid isPermaLink="false">w_F_202609_02</guid>
+    <pubDate>Wed, 03 Jun 2026 17:51:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/4448633e/1/o/w_F_202609_02.mp3" length="11137006" type="audio/mpeg"/>
+    <itunes:duration>1385</itunes:duration>
+  </item>
+  <item>
+    <title>Fais confiance au Dieu qui te protège et qui te protégera (2-8 novembre)</title>
+    <description>Numéro de septembre 2026, article 1</description>
+    <guid isPermaLink="false">w_F_202609_01</guid>
+    <pubDate>Wed, 03 Jun 2026 17:50:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/246f4b4/1/o/w_F_202609_01.mp3" length="11221090" type="audio/mpeg"/>
+    <itunes:duration>1395</itunes:duration>
+  </item>
+</channel>
+</rss>
