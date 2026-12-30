@@ -37,11 +37,12 @@ TEXT = {
           "author": "Unofficial; audio from jw.org",
           "months": "January February March April May June July August September "
                     "October November December".split()},
-    "F": {"code": "fr", "item": "Numéro de {month} {year}, article {track}",
+    "F": {"code": "fr", "item": "Numéro {month} {year}, article {track}",
           "about": "Flux personnel non officiel. Liens vers les fichiers audio de jw.org.",
           "author": "Non officiel ; audio de jw.org",
-          "months": "janvier février mars avril mai juin juillet août septembre "
-                    "octobre novembre décembre".split()},
+          "months": ["de janvier", "de février", "de mars", "d'avril", "de mai", "de juin",
+                     "de juillet", "d'août", "de septembre", "d'octobre", "de novembre",
+                     "de décembre"]},
 }
 
 API = ("https://b.jw-cdn.org/apis/pub-media/GETPUBMEDIALINKS?output=json&pub={pub}"
