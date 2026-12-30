@@ -111,7 +111,7 @@ def main():
     FEED.write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
-  <title>Watchtower Study Articles (personal feed)</title>
+  <title>JW: Watchtower (Study) English</title>
   <link>https://www.jw.org/en/library/magazines/</link>
   <description>Unofficial personal feed. Links to audio hosted on jw.org.</description>
   <language>en</language>
