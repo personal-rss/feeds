@@ -6,6 +6,7 @@
   <description>Unofficial personal feed. Links to audio hosted on jw.org.</description>
   <language>en</language>
   <itunes:author>Unofficial; audio from jw.org</itunes:author>
+  <itunes:image href="https://personal-rss.github.io/feeds/watchtower-study-en.png"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <item>
