@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>JW: Awake! English</title>
+  <link>https://www.jw.org/en/library/magazines/</link>
+  <description>Unofficial personal feed. Links to audio hosted on jw.org.</description>
+  <language>en</language>
+  <itunes:author>Unofficial; audio from jw.org</itunes:author>
+  <itunes:image href="https://personal-rss.github.io/feeds/awake-en.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Page 16</title>
+    <description>November 2026 issue, article 7</description>
+    <guid isPermaLink="false">g_E_202611_07</guid>
+    <pubDate>Tue, 11 Aug 2026 15:11:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e2e5d30/1/o/g_E_202611_07.mp3" length="711935" type="audio/mpeg"/>
+    <itunes:duration>56</itunes:duration>
+  </item>
+  <item>
+    <title>Find Purpose in Life</title>
+    <description>November 2026 issue, article 6</description>
+    <guid isPermaLink="false">g_E_202611_06</guid>
+    <pubDate>Tue, 11 Aug 2026 15:10:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d89f7c4/1/o/g_E_202611_06.mp3" length="3580725" type="audio/mpeg"/>
+    <itunes:duration>294</itunes:duration>
+  </item>
+  <item>
+    <title>Make Good Friends</title>
+    <description>November 2026 issue, article 5</description>
+    <guid isPermaLink="false">g_E_202611_05</guid>
+    <pubDate>Tue, 11 Aug 2026 15:09:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/30115a9/1/o/g_E_202611_05.mp3" length="3948218" type="audio/mpeg"/>
+    <itunes:duration>325</itunes:duration>
+  </item>
+  <item>
+    <title>Focus on Others</title>
+    <description>November 2026 issue, article 4</description>
+    <guid isPermaLink="false">g_E_202611_04</guid>
+    <pubDate>Tue, 11 Aug 2026 15:08:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/c9e39e/1/o/g_E_202611_04.mp3" length="3734460" type="audio/mpeg"/>
+    <itunes:duration>306</itunes:duration>
+  </item>
+  <item>
+    <title>Why Are So Many People Lonely?</title>
+    <description>November 2026 issue, article 3</description>
+    <guid isPermaLink="false">g_E_202611_03</guid>
+    <pubDate>Tue, 11 Aug 2026 15:07:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/5b6889/1/o/g_E_202611_03.mp3" length="4191071" type="audio/mpeg"/>
+    <itunes:duration>344</itunes:duration>
+  </item>
+  <item>
+    <title>What Is Loneliness?</title>
+    <description>November 2026 issue, article 2</description>
+    <guid isPermaLink="false">g_E_202611_02</guid>
+    <pubDate>Tue, 11 Aug 2026 15:06:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/0580f5b/1/o/g_E_202611_02.mp3" length="1369532" type="audio/mpeg"/>
+    <itunes:duration>108</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>November 2026 issue, article 1</description>
+    <guid isPermaLink="false">g_E_202611_01</guid>
+    <pubDate>Tue, 11 Aug 2026 15:05:09 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/ed5ca3/1/o/g_E_202611_01.mp3" length="617306" type="audio/mpeg"/>
+    <itunes:duration>49</itunes:duration>
+  </item>
+  <item>
+    <title>Learn More</title>
+    <description>November 2025 issue, article 7</description>
+    <guid isPermaLink="false">g_E_202511_07</guid>
+    <pubDate>Mon, 28 Jul 2025 17:44:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/4294084/1/o/g_E_202511_07.mp3" length="445558" type="audio/mpeg"/>
+    <itunes:duration>49</itunes:duration>
+  </item>
+  <item>
+    <title>Coping With Rising Prices—Be Hopeful</title>
+    <description>November 2025 issue, article 6</description>
+    <guid isPermaLink="false">g_E_202511_06</guid>
+    <pubDate>Mon, 28 Jul 2025 17:43:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/8b8547/1/o/g_E_202511_06.mp3" length="1726338" type="audio/mpeg"/>
+    <itunes:duration>207</itunes:duration>
+  </item>
+  <item>
+    <title>Coping With Rising Prices—Be Generous</title>
+    <description>November 2025 issue, article 5</description>
+    <guid isPermaLink="false">g_E_202511_05</guid>
+    <pubDate>Mon, 28 Jul 2025 17:42:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/6277c78/1/o/g_E_202511_05.mp3" length="1892061" type="audio/mpeg"/>
+    <itunes:duration>226</itunes:duration>
+  </item>
+  <item>
+    <title>Coping With Rising Prices—Be Content</title>
+    <description>November 2025 issue, article 4</description>
+    <guid isPermaLink="false">g_E_202511_04</guid>
+    <pubDate>Mon, 28 Jul 2025 17:41:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/2065a27/1/o/g_E_202511_04.mp3" length="1728523" type="audio/mpeg"/>
+    <itunes:duration>207</itunes:duration>
+  </item>
+  <item>
+    <title>Coping With Rising Prices—Manage Your Funds Wisely</title>
+    <description>November 2025 issue, article 3</description>
+    <guid isPermaLink="false">g_E_202511_03</guid>
+    <pubDate>Mon, 28 Jul 2025 17:40:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/efed9df/1/o/g_E_202511_03.mp3" length="3250071" type="audio/mpeg"/>
+    <itunes:duration>399</itunes:duration>
+  </item>
+  <item>
+    <title>Coping With Rising Prices—Accept the Reality</title>
+    <description>November 2025 issue, article 2</description>
+    <guid isPermaLink="false">g_E_202511_02</guid>
+    <pubDate>Mon, 28 Jul 2025 17:39:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/c0ec43/1/o/g_E_202511_02.mp3" length="1352260" type="audio/mpeg"/>
+    <itunes:duration>159</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>November 2025 issue, article 1</description>
+    <guid isPermaLink="false">g_E_202511_01</guid>
+    <pubDate>Mon, 28 Jul 2025 17:38:14 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/5b3da08/1/o/g_E_202511_01.mp3" length="416657" type="audio/mpeg"/>
+    <itunes:duration>48</itunes:duration>
+  </item>
+  <item>
+    <title>What Has Happened to Respect?</title>
+    <description>November 2024 issue, article 6</description>
+    <guid isPermaLink="false">g_E_202411_06</guid>
+    <pubDate>Mon, 26 Aug 2024 13:03:12 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/4249a0/1/o/g_E_202411_06.mp3" length="340559" type="audio/mpeg"/>
+    <itunes:duration>35</itunes:duration>
+  </item>
+  <item>
+    <title>What Has Happened to Respect for Self?</title>
+    <description>November 2024 issue, article 5</description>
+    <guid isPermaLink="false">g_E_202411_05</guid>
+    <pubDate>Mon, 26 Aug 2024 13:02:12 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e32f04c/1/o/g_E_202411_05.mp3" length="2318364" type="audio/mpeg"/>
+    <itunes:duration>284</itunes:duration>
+  </item>
+  <item>
+    <title>What Has Happened to Respect for Family?</title>
+    <description>November 2024 issue, article 4</description>
+    <guid isPermaLink="false">g_E_202411_04</guid>
+    <pubDate>Mon, 26 Aug 2024 13:01:12 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/50206eb/1/o/g_E_202411_04.mp3" length="2354818" type="audio/mpeg"/>
+    <itunes:duration>288</itunes:duration>
+  </item>
+  <item>
+    <title>What Has Happened to Respect for Life?</title>
+    <description>November 2024 issue, article 3</description>
+    <guid isPermaLink="false">g_E_202411_03</guid>
+    <pubDate>Mon, 26 Aug 2024 13:00:12 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/5cafd1/1/o/g_E_202411_03.mp3" length="2669739" type="audio/mpeg"/>
+    <itunes:duration>327</itunes:duration>
+  </item>
+  <item>
+    <title>What Has Happened to Respect for Others?</title>
+    <description>November 2024 issue, article 2</description>
+    <guid isPermaLink="false">g_E_202411_02</guid>
+    <pubDate>Mon, 26 Aug 2024 12:59:12 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/102d20/1/o/g_E_202411_02.mp3" length="2049499" type="audio/mpeg"/>
+    <itunes:duration>249</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>November 2024 issue, article 1</description>
+    <guid isPermaLink="false">g_E_202411_01</guid>
+    <pubDate>Mon, 26 Aug 2024 12:58:12 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e84b27e/1/o/g_E_202411_01.mp3" length="501416" type="audio/mpeg"/>
+    <itunes:duration>58</itunes:duration>
+  </item>
+  <item>
+    <title>In This Issue of Awake!</title>
+    <description>November 2023 issue, article 7</description>
+    <guid isPermaLink="false">g_E_202311_07</guid>
+    <pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/05226e/1/o/g_E_202311_07.mp3" length="535579" type="audio/mpeg"/>
+    <itunes:duration>62</itunes:duration>
+  </item>
+  <item>
+    <title>God Promises That Our Planet Will Survive</title>
+    <description>November 2023 issue, article 6</description>
+    <guid isPermaLink="false">g_E_202311_06</guid>
+    <pubDate>Tue, 31 Oct 2023 23:59:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e3484e/1/o/g_E_202311_06.mp3" length="1439660" type="audio/mpeg"/>
+    <itunes:duration>170</itunes:duration>
+  </item>
+  <item>
+    <title>Air</title>
+    <description>November 2023 issue, article 5</description>
+    <guid isPermaLink="false">g_E_202311_05</guid>
+    <pubDate>Tue, 31 Oct 2023 23:58:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/ff4be2/1/o/g_E_202311_05.mp3" length="3199930" type="audio/mpeg"/>
+    <itunes:duration>395</itunes:duration>
+  </item>
+  <item>
+    <title>Forests</title>
+    <description>November 2023 issue, article 4</description>
+    <guid isPermaLink="false">g_E_202311_04</guid>
+    <pubDate>Tue, 31 Oct 2023 23:57:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d37881/2/o/g_E_202311_04.mp3" length="2691525" type="audio/mpeg"/>
+    <itunes:duration>325</itunes:duration>
+  </item>
+  <item>
+    <title>Oceans</title>
+    <description>November 2023 issue, article 3</description>
+    <guid isPermaLink="false">g_E_202311_03</guid>
+    <pubDate>Tue, 31 Oct 2023 23:56:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/eece76/2/o/g_E_202311_03.mp3" length="2931323" type="audio/mpeg"/>
+    <itunes:duration>358</itunes:duration>
+  </item>
+  <item>
+    <title>Fresh Water</title>
+    <description>November 2023 issue, article 2</description>
+    <guid isPermaLink="false">g_E_202311_02</guid>
+    <pubDate>Tue, 31 Oct 2023 23:55:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/68beb2/2/o/g_E_202311_02.mp3" length="3053874" type="audio/mpeg"/>
+    <itunes:duration>371</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>November 2023 issue, article 1</description>
+    <guid isPermaLink="false">g_E_202311_01</guid>
+    <pubDate>Tue, 31 Oct 2023 23:54:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/ff48fcf/2/o/g_E_202311_01.mp3" length="319410" type="audio/mpeg"/>
+    <itunes:duration>36</itunes:duration>
+  </item>
+  <item>
+    <title>In This Issue of Awake!</title>
+    <description>July 2022 issue, article 7</description>
+    <guid isPermaLink="false">g_E_202207_07</guid>
+    <pubDate>Fri, 01 Jul 2022 00:00:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/78be46/1/o/g_E_202207_07.mp3" length="461309" type="audio/mpeg"/>
+    <itunes:duration>41</itunes:duration>
+  </item>
+  <item>
+    <title>Protect Your Hope</title>
+    <description>July 2022 issue, article 6</description>
+    <guid isPermaLink="false">g_E_202207_06</guid>
+    <pubDate>Thu, 30 Jun 2022 23:59:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/bb69dc9/1/o/g_E_202207_06.mp3" length="2802088" type="audio/mpeg"/>
+    <itunes:duration>345</itunes:duration>
+  </item>
+  <item>
+    <title>Protect Your Relationships</title>
+    <description>July 2022 issue, article 5</description>
+    <guid isPermaLink="false">g_E_202207_05</guid>
+    <pubDate>Thu, 30 Jun 2022 23:58:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/6ed1cd4/1/o/g_E_202207_05.mp3" length="2399365" type="audio/mpeg"/>
+    <itunes:duration>287</itunes:duration>
+  </item>
+  <item>
+    <title>Protect Your Livelihood</title>
+    <description>July 2022 issue, article 4</description>
+    <guid isPermaLink="false">g_E_202207_04</guid>
+    <pubDate>Thu, 30 Jun 2022 23:57:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/a6ede4a/1/o/g_E_202207_04.mp3" length="2651255" type="audio/mpeg"/>
+    <itunes:duration>319</itunes:duration>
+  </item>
+  <item>
+    <title>Protect Your Health</title>
+    <description>July 2022 issue, article 3</description>
+    <guid isPermaLink="false">g_E_202207_03</guid>
+    <pubDate>Thu, 30 Jun 2022 23:56:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/674e80/1/o/g_E_202207_03.mp3" length="2745524" type="audio/mpeg"/>
+    <itunes:duration>323</itunes:duration>
+  </item>
+  <item>
+    <title>A World in Turmoil—How Can You Cope?</title>
+    <description>July 2022 issue, article 2</description>
+    <guid isPermaLink="false">g_E_202207_02</guid>
+    <pubDate>Thu, 30 Jun 2022 23:55:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d01ec8/1/o/g_E_202207_02.mp3" length="651515" type="audio/mpeg"/>
+    <itunes:duration>73</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>July 2022 issue, article 1</description>
+    <guid isPermaLink="false">g_E_202207_01</guid>
+    <pubDate>Thu, 30 Jun 2022 23:54:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/ec14fc/1/o/g_E_202207_01.mp3" length="275206" type="audio/mpeg"/>
+    <itunes:duration>30</itunes:duration>
+  </item>
+</channel>
+</rss>

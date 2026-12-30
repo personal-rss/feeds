@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>JW: Watchtower (Public) English</title>
+  <link>https://www.jw.org/en/library/magazines/</link>
+  <description>Unofficial personal feed. Links to audio hosted on jw.org.</description>
+  <language>en</language>
+  <itunes:author>Unofficial; audio from jw.org</itunes:author>
+  <itunes:image href="https://personal-rss.github.io/feeds/watchtower-public-en.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>Which do you think is the best equipped to bring world peace?</title>
+    <description>September 2026 issue, article 6</description>
+    <guid isPermaLink="false">wp_E_202609_06</guid>
+    <pubDate>Wed, 20 May 2026 19:55:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/441b3e5/1/o/wp_E_202609_06.mp3" length="274952" type="audio/mpeg"/>
+    <itunes:duration>35</itunes:duration>
+  </item>
+  <item>
+    <title>Can Economic Reform Bring World Peace?</title>
+    <description>September 2026 issue, article 5</description>
+    <guid isPermaLink="false">wp_E_202609_05</guid>
+    <pubDate>Wed, 20 May 2026 19:54:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/abc31e0/1/o/wp_E_202609_05.mp3" length="1521068" type="audio/mpeg"/>
+    <itunes:duration>243</itunes:duration>
+  </item>
+  <item>
+    <title>Can Technology Bring World Peace?</title>
+    <description>September 2026 issue, article 4</description>
+    <guid isPermaLink="false">wp_E_202609_04</guid>
+    <pubDate>Wed, 20 May 2026 19:53:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/c70512/1/o/wp_E_202609_04.mp3" length="1591816" type="audio/mpeg"/>
+    <itunes:duration>249</itunes:duration>
+  </item>
+  <item>
+    <title>Can Religion Bring World Peace?</title>
+    <description>September 2026 issue, article 3</description>
+    <guid isPermaLink="false">wp_E_202609_03</guid>
+    <pubDate>Wed, 20 May 2026 19:52:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/509d00/1/o/wp_E_202609_03.mp3" length="1430036" type="audio/mpeg"/>
+    <itunes:duration>229</itunes:duration>
+  </item>
+  <item>
+    <title>Can Better Government Bring World Peace?</title>
+    <description>September 2026 issue, article 2</description>
+    <guid isPermaLink="false">wp_E_202609_02</guid>
+    <pubDate>Wed, 20 May 2026 19:51:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d39246/1/o/wp_E_202609_02.mp3" length="1842679" type="audio/mpeg"/>
+    <itunes:duration>297</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>September 2026 issue, article 1</description>
+    <guid isPermaLink="false">wp_E_202609_01</guid>
+    <pubDate>Wed, 20 May 2026 19:50:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/450a92c/2/o/wp_E_202609_01.mp3" length="227410" type="audio/mpeg"/>
+    <itunes:duration>32</itunes:duration>
+  </item>
+  <item>
+    <title>Have You Ever Wondered?</title>
+    <description>September 2025 issue, article 8</description>
+    <guid isPermaLink="false">wp_E_202509_08</guid>
+    <pubDate>Wed, 19 Mar 2025 17:17:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/37f7d89/2/o/wp_E_202509_08.mp3" length="463292" type="audio/mpeg"/>
+    <itunes:duration>50</itunes:duration>
+  </item>
+  <item>
+    <title>Finding Peace Despite War and Violent Conflict</title>
+    <description>September 2025 issue, article 7</description>
+    <guid isPermaLink="false">wp_E_202509_07</guid>
+    <pubDate>Wed, 19 Mar 2025 17:16:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/fb46f2/1/o/wp_E_202509_07.mp3" length="2349160" type="audio/mpeg"/>
+    <itunes:duration>280</itunes:duration>
+  </item>
+  <item>
+    <title>How War and Violent Conflict Will End</title>
+    <description>September 2025 issue, article 6</description>
+    <guid isPermaLink="false">wp_E_202509_06</guid>
+    <pubDate>Wed, 19 Mar 2025 17:15:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/7e95f7/1/o/wp_E_202509_06.mp3" length="2602632" type="audio/mpeg"/>
+    <itunes:duration>318</itunes:duration>
+  </item>
+  <item>
+    <title>Why War and Violent Conflict Continue</title>
+    <description>September 2025 issue, article 5</description>
+    <guid isPermaLink="false">wp_E_202509_05</guid>
+    <pubDate>Wed, 19 Mar 2025 17:14:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/b1369a/1/o/wp_E_202509_05.mp3" length="1150125" type="audio/mpeg"/>
+    <itunes:duration>139</itunes:duration>
+  </item>
+  <item>
+    <title>Can We End War and Violent Conflict?</title>
+    <description>September 2025 issue, article 4</description>
+    <guid isPermaLink="false">wp_E_202509_04</guid>
+    <pubDate>Wed, 19 Mar 2025 17:13:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/8a5da6e/1/o/wp_E_202509_04.mp3" length="3151860" type="audio/mpeg"/>
+    <itunes:duration>385</itunes:duration>
+  </item>
+  <item>
+    <title>How War and Violent Conflict Affect Us All</title>
+    <description>September 2025 issue, article 3</description>
+    <guid isPermaLink="false">wp_E_202509_03</guid>
+    <pubDate>Wed, 19 Mar 2025 17:12:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/84450e/1/o/wp_E_202509_03.mp3" length="2130265" type="audio/mpeg"/>
+    <itunes:duration>259</itunes:duration>
+  </item>
+  <item>
+    <title>The Horror of War</title>
+    <description>September 2025 issue, article 2</description>
+    <guid isPermaLink="false">wp_E_202509_02</guid>
+    <pubDate>Wed, 19 Mar 2025 17:11:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/58b123/1/o/wp_E_202509_02.mp3" length="1086926" type="audio/mpeg"/>
+    <itunes:duration>131</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>September 2025 issue, article 1</description>
+    <guid isPermaLink="false">wp_E_202509_01</guid>
+    <pubDate>Wed, 19 Mar 2025 17:10:40 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/7b8efd/1/o/wp_E_202509_01.mp3" length="516995" type="audio/mpeg"/>
+    <itunes:duration>60</itunes:duration>
+  </item>
+  <item>
+    <title>Where Can You Find Reliable Guidance Today?</title>
+    <description>July 2024 issue, article 7</description>
+    <guid isPermaLink="false">wp_E_202407_07</guid>
+    <pubDate>Mon, 22 Apr 2024 19:28:49 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/89fe4f/1/o/wp_E_202407_07.mp3" length="710154" type="audio/mpeg"/>
+    <itunes:duration>78</itunes:duration>
+  </item>
+  <item>
+    <title>Right and Wrong: A Choice You Must Make</title>
+    <description>July 2024 issue, article 6</description>
+    <guid isPermaLink="false">wp_E_202407_06</guid>
+    <pubDate>Mon, 22 Apr 2024 19:27:49 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e9716a/1/o/wp_E_202407_06.mp3" length="1726689" type="audio/mpeg"/>
+    <itunes:duration>208</itunes:duration>
+  </item>
+  <item>
+    <title>Right and Wrong: Guidance That Works</title>
+    <description>July 2024 issue, article 5</description>
+    <guid isPermaLink="false">wp_E_202407_05</guid>
+    <pubDate>Mon, 22 Apr 2024 19:26:49 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/a269907/1/o/wp_E_202407_05.mp3" length="3904057" type="audio/mpeg"/>
+    <itunes:duration>476</itunes:duration>
+  </item>
+  <item>
+    <title>Right and Wrong: The Bible—A Reliable Guide</title>
+    <description>July 2024 issue, article 4</description>
+    <guid isPermaLink="false">wp_E_202407_04</guid>
+    <pubDate>Mon, 22 Apr 2024 19:25:49 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/7d65dc/1/o/wp_E_202407_04.mp3" length="3684831" type="audio/mpeg"/>
+    <itunes:duration>457</itunes:duration>
+  </item>
+  <item>
+    <title>Right and Wrong: What Guides Many</title>
+    <description>July 2024 issue, article 3</description>
+    <guid isPermaLink="false">wp_E_202407_03</guid>
+    <pubDate>Mon, 22 Apr 2024 19:24:49 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/09125ff/1/o/wp_E_202407_03.mp3" length="2194953" type="audio/mpeg"/>
+    <itunes:duration>263</itunes:duration>
+  </item>
+  <item>
+    <title>Right and Wrong: A Question We All Face</title>
+    <description>July 2024 issue, article 2</description>
+    <guid isPermaLink="false">wp_E_202407_02</guid>
+    <pubDate>Mon, 22 Apr 2024 19:23:49 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/fb302fc/1/o/wp_E_202407_02.mp3" length="993967" type="audio/mpeg"/>
+    <itunes:duration>117</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>July 2024 issue, article 1</description>
+    <guid isPermaLink="false">wp_E_202407_01</guid>
+    <pubDate>Mon, 22 Apr 2024 19:22:49 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/b084fe/1/o/wp_E_202407_01.mp3" length="384575" type="audio/mpeg"/>
+    <itunes:duration>44</itunes:duration>
+  </item>
+  <item>
+    <title>God Promises Perfect Mental Health</title>
+    <description>May 2023 issue, article 9</description>
+    <guid isPermaLink="false">wp_E_202305_09</guid>
+    <pubDate>Mon, 01 May 2023 00:00:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/efecab3/1/o/wp_E_202305_09.mp3" length="480894" type="audio/mpeg"/>
+    <itunes:duration>50</itunes:duration>
+  </item>
+  <item>
+    <title>How to Help Those With Mental Health Challenges</title>
+    <description>May 2023 issue, article 8</description>
+    <guid isPermaLink="false">wp_E_202305_08</guid>
+    <pubDate>Sun, 30 Apr 2023 23:59:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/379705/2/o/wp_E_202305_08.mp3" length="2082720" type="audio/mpeg"/>
+    <itunes:duration>249</itunes:duration>
+  </item>
+  <item>
+    <title>4 The Bible Offers Practical Advice</title>
+    <description>May 2023 issue, article 7</description>
+    <guid isPermaLink="false">wp_E_202305_07</guid>
+    <pubDate>Sun, 30 Apr 2023 23:58:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/da17ec/1/o/wp_E_202305_07.mp3" length="1977334" type="audio/mpeg"/>
+    <itunes:duration>229</itunes:duration>
+  </item>
+  <item>
+    <title>3 Benefit From Bible Examples</title>
+    <description>May 2023 issue, article 6</description>
+    <guid isPermaLink="false">wp_E_202305_06</guid>
+    <pubDate>Sun, 30 Apr 2023 23:57:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/f02572/1/o/wp_E_202305_06.mp3" length="2349896" type="audio/mpeg"/>
+    <itunes:duration>287</itunes:duration>
+  </item>
+  <item>
+    <title>2 "Comfort From the Scriptures"</title>
+    <description>May 2023 issue, article 5</description>
+    <guid isPermaLink="false">wp_E_202305_05</guid>
+    <pubDate>Sun, 30 Apr 2023 23:56:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/dbb01f/2/o/wp_E_202305_05.mp3" length="2162562" type="audio/mpeg"/>
+    <itunes:duration>259</itunes:duration>
+  </item>
+  <item>
+    <title>1 Prayer—"Throw All Your Anxiety on Him"</title>
+    <description>May 2023 issue, article 4</description>
+    <guid isPermaLink="false">wp_E_202305_04</guid>
+    <pubDate>Sun, 30 Apr 2023 23:55:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/d1b446/1/o/wp_E_202305_04.mp3" length="2072089" type="audio/mpeg"/>
+    <itunes:duration>249</itunes:duration>
+  </item>
+  <item>
+    <title>God Cares for You</title>
+    <description>May 2023 issue, article 3</description>
+    <guid isPermaLink="false">wp_E_202305_03</guid>
+    <pubDate>Sun, 30 Apr 2023 23:54:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/e1e252/1/o/wp_E_202305_03.mp3" length="843575" type="audio/mpeg"/>
+    <itunes:duration>88</itunes:duration>
+  </item>
+  <item>
+    <title>A Worldwide Mental Health Crisis</title>
+    <description>May 2023 issue, article 2</description>
+    <guid isPermaLink="false">wp_E_202305_02</guid>
+    <pubDate>Sun, 30 Apr 2023 23:53:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/3c138b/1/o/wp_E_202305_02.mp3" length="1911792" type="audio/mpeg"/>
+    <itunes:duration>230</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>May 2023 issue, article 1</description>
+    <guid isPermaLink="false">wp_E_202305_01</guid>
+    <pubDate>Sun, 30 Apr 2023 23:52:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/fcb0fb/2/o/wp_E_202305_01.mp3" length="581481" type="audio/mpeg"/>
+    <itunes:duration>39</itunes:duration>
+  </item>
+  <item>
+    <title>Victims of Hatred Everywhere</title>
+    <description>May 2022 issue, article 10</description>
+    <guid isPermaLink="false">wp_E_202205_10</guid>
+    <pubDate>Sun, 01 May 2022 00:00:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/dab7ba/1/o/wp_E_202205_10.mp3" length="510205" type="audio/mpeg"/>
+    <itunes:duration>51</itunes:duration>
+  </item>
+  <item>
+    <title>When Hatred Will Be Gone Forever!</title>
+    <description>May 2022 issue, article 9</description>
+    <guid isPermaLink="false">wp_E_202205_09</guid>
+    <pubDate>Sat, 30 Apr 2022 23:59:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/da55e8/1/o/wp_E_202205_09.mp3" length="2267762" type="audio/mpeg"/>
+    <itunes:duration>278</itunes:duration>
+  </item>
+  <item>
+    <title>Conquer Hatred With God’s Help</title>
+    <description>May 2022 issue, article 8</description>
+    <guid isPermaLink="false">wp_E_202205_08</guid>
+    <pubDate>Sat, 30 Apr 2022 23:58:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/037f20e/1/o/wp_E_202205_08.mp3" length="1941617" type="audio/mpeg"/>
+    <itunes:duration>232</itunes:duration>
+  </item>
+  <item>
+    <title>Get Hatred Out of Your Mind</title>
+    <description>May 2022 issue, article 7</description>
+    <guid isPermaLink="false">wp_E_202205_07</guid>
+    <pubDate>Sat, 30 Apr 2022 23:57:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/f041c7/1/o/wp_E_202205_07.mp3" length="1946075" type="audio/mpeg"/>
+    <itunes:duration>235</itunes:duration>
+  </item>
+  <item>
+    <title>Do Not Seek Revenge</title>
+    <description>May 2022 issue, article 6</description>
+    <guid isPermaLink="false">wp_E_202205_06</guid>
+    <pubDate>Sat, 30 Apr 2022 23:56:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/001dd6/1/o/wp_E_202205_06.mp3" length="2090665" type="audio/mpeg"/>
+    <itunes:duration>248</itunes:duration>
+  </item>
+  <item>
+    <title>Be Impartial</title>
+    <description>May 2022 issue, article 5</description>
+    <guid isPermaLink="false">wp_E_202205_05</guid>
+    <pubDate>Sat, 30 Apr 2022 23:55:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/094ca73/1/o/wp_E_202205_05.mp3" length="1871165" type="audio/mpeg"/>
+    <itunes:duration>225</itunes:duration>
+  </item>
+  <item>
+    <title>How to Break the Cycle of Hatred</title>
+    <description>May 2022 issue, article 4</description>
+    <guid isPermaLink="false">wp_E_202205_04</guid>
+    <pubDate>Sat, 30 Apr 2022 23:54:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/598073/1/o/wp_E_202205_04.mp3" length="262413" type="audio/mpeg"/>
+    <itunes:duration>28</itunes:duration>
+  </item>
+  <item>
+    <title>Why Such a Cycle of Hatred?</title>
+    <description>May 2022 issue, article 3</description>
+    <guid isPermaLink="false">wp_E_202205_03</guid>
+    <pubDate>Sat, 30 Apr 2022 23:53:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/bca20e/1/o/wp_E_202205_03.mp3" length="2136421" type="audio/mpeg"/>
+    <itunes:duration>263</itunes:duration>
+  </item>
+  <item>
+    <title>We Can Conquer Hatred!</title>
+    <description>May 2022 issue, article 2</description>
+    <guid isPermaLink="false">wp_E_202205_02</guid>
+    <pubDate>Sat, 30 Apr 2022 23:52:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/810f271/1/o/wp_E_202205_02.mp3" length="734122" type="audio/mpeg"/>
+    <itunes:duration>82</itunes:duration>
+  </item>
+  <item>
+    <title>Introduction</title>
+    <description>May 2022 issue, article 1</description>
+    <guid isPermaLink="false">wp_E_202205_01</guid>
+    <pubDate>Sat, 30 Apr 2022 23:51:00 +0000</pubDate>
+    <enclosure url="https://cfp2.jw-cdn.org/a/f56b1d6/1/o/wp_E_202205_01.mp3" length="647937" type="audio/mpeg"/>
+    <itunes:duration>42</itunes:duration>
+  </item>
+</channel>
+</rss>
