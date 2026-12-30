@@ -23,6 +23,7 @@ API = ("https://b.jw-cdn.org/apis/pub-media/GETPUBMEDIALINKS?output=json&pub=w"
        "&issue={issue}&fileformat=MP3&alllangs=0&langwritten={lang}&txtCMSLang={lang}")
 STATE = Path("episodes.json")
 FEED = Path("watchtower-study-en.xml")
+LOGO = "https://personal-rss.github.io/feeds/watchtower-study-en.png"  # original design
 ALLOWED_HOSTS = ("jw.org", "jw-cdn.org")  # jw.org's own servers
 
 
@@ -116,6 +117,7 @@ def main():
   <description>Unofficial personal feed. Links to audio hosted on jw.org.</description>
   <language>en</language>
   <itunes:author>Unofficial; audio from jw.org</itunes:author>
+  <itunes:image href="{LOGO}"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
 {chr(10).join(items)}
