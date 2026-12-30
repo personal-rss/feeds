@@ -1,6 +1,6 @@
-"""Builds watchtower-study-en.xml, a personal podcast feed for The Watchtower (Study Edition).
+"""Builds personal podcast feeds for The Watchtower (study and public) and Awake!
 
-Unofficial. The feed only LINKS to the MP3 files on jw.org's own servers;
+Unofficial. The feeds only LINK to the MP3 files on jw.org's own servers;
 no audio is copied or stored here. Uses only Python's standard library.
 """
 import json
@@ -15,21 +15,30 @@ from pathlib import Path
 from xml.sax.saxutils import escape, quoteattr
 
 LANG = "E"            # jw.org language code (E = English)
-MONTHS_BACK = 3       # how many past issues to include
-MONTHS_AHEAD = 6      # study issues are posted months before their cover date
-KEEP_ISSUES = 18      # older issues drop out of the feed
+MONTHS_BACK = 3       # how far back to look for issues not seen before
+MONTHS_AHEAD = 9      # issues are posted months before their cover date
 
-API = ("https://b.jw-cdn.org/apis/pub-media/GETPUBMEDIALINKS?output=json&pub=w"
+# pub: jw.org's code. since: oldest issue to include when a feed is first built.
+# keep: how many issues stay in the feed; older ones drop out.
+FEEDS = [
+    {"pub": "w", "name": "watchtower-study-en", "since": "202609", "keep": 18,
+     "title": "JW: Watchtower (Study) English"},
+    {"pub": "wp", "name": "watchtower-public-en", "since": "202201", "keep": 18,
+     "title": "JW: Watchtower (Public) English"},
+    {"pub": "g", "name": "awake-en", "since": "202201", "keep": 18,
+     "title": "JW: Awake! English"},
+]
+
+API = ("https://b.jw-cdn.org/apis/pub-media/GETPUBMEDIALINKS?output=json&pub={pub}"
        "&issue={issue}&fileformat=MP3&alllangs=0&langwritten={lang}&txtCMSLang={lang}")
 STATE = Path("episodes.json")
-FEED = Path("watchtower-study-en.xml")
-LOGO = "https://personal-rss.github.io/feeds/watchtower-study-en.png"  # original design
+SITE = "https://personal-rss.github.io/feeds/"
 ALLOWED_HOSTS = ("jw.org", "jw-cdn.org")  # jw.org's own servers
 
 
-def fetch_issue(issue):
+def fetch_issue(pub, issue):
     """Return the MP3 list for an issue, or [] if it isn't posted yet."""
-    req = urllib.request.Request(API.format(issue=issue, lang=LANG),
+    req = urllib.request.Request(API.format(pub=pub, issue=issue, lang=LANG),
                                  headers={"User-Agent": "personal-podcast-feed/1.0"})
     for attempt in range(3):
         try:
@@ -55,47 +64,54 @@ def check_url(url):
         sys.exit(f"Unexpected link, leaving the feed unchanged: {url}")
 
 
-def issues_to_check(now):
+def issues_to_check(now, since, known):
+    """Recent and upcoming months, plus known issues in case jw.org moves a file."""
     base = now.year * 12 + now.month - 1
-    for n in range(base - MONTHS_BACK, base + MONTHS_AHEAD + 1):
-        yield f"{n // 12}{n % 12 + 1:02d}"
+    first = base - MONTHS_BACK
+    if not known:
+        first = min(first, int(since[:4]) * 12 + int(since[4:]) - 1)
+    months = {f"{n // 12}{n % 12 + 1:02d}" for n in range(first, base + MONTHS_AHEAD + 1)}
+    return sorted(months | known)
 
 
-def main():
-    now = datetime.now(timezone.utc).replace(microsecond=0)
-    first_run = not STATE.exists()
-    episodes = {} if first_run else json.loads(STATE.read_text(encoding="utf-8"))
+def update_episodes(feed, episodes, now):
+    """Return this feed's episodes, refreshed from jw.org."""
+    pub = feed["pub"]
+    first_run = not episodes
+    known = {e["issue"] for e in episodes.values()}
     found = 0
-
-    for issue in issues_to_check(now):
-        tracks = [t for t in fetch_issue(issue)
+    for issue in issues_to_check(now, feed["since"], known):
+        tracks = [t for t in fetch_issue(pub, issue)
                   if t.get("track") and t["file"]["url"].endswith(".mp3")]
         found += len(tracks)
         if not tracks:
             continue
         # New articles are dated when first seen, so the app treats them as new.
-        # On the very first run, back issues use jw.org's file dates instead.
+        # When a feed is first built, back issues use jw.org's file date or the
+        # cover month, whichever is earlier (old files were re-uploaded later).
         base = now
         if first_run:
             newest = max(t["file"]["modifiedDatetime"] for t in tracks)
-            base = datetime.fromisoformat(newest).replace(tzinfo=timezone.utc)
+            base = min(datetime.fromisoformat(newest).replace(tzinfo=timezone.utc),
+                       datetime.strptime(issue, "%Y%m").replace(tzinfo=timezone.utc))
         count = max(t["track"] for t in tracks)
         for t in tracks:
             check_url(t["file"]["url"])
-            key = f"w_{LANG}_{issue}_{t['track']:02d}"
+            key = f"{pub}_{LANG}_{issue}_{t['track']:02d}"
             old = episodes.get(key, {})
             published = old.get("published") or (
                 base - timedelta(minutes=count - t["track"])).isoformat()
             episodes[key] = {"issue": issue, "track": t["track"], "title": t["title"],
                              "url": t["file"]["url"], "size": t["filesize"],
                              "seconds": round(t["duration"]), "published": published}
-
     if not found:
-        sys.exit("jw.org returned no articles at all; leaving the feed unchanged.")
+        sys.exit(f"jw.org returned nothing for {feed['title']}; leaving all feeds unchanged.")
+    print(f"{feed['title']}: {found} found on jw.org")
+    keep = set(sorted({e["issue"] for e in episodes.values()})[-feed["keep"]:])
+    return {k: e for k, e in sorted(episodes.items()) if e["issue"] in keep}
 
-    keep = set(sorted({e["issue"] for e in episodes.values()})[-KEEP_ISSUES:])
-    episodes = {k: e for k, e in sorted(episodes.items()) if e["issue"] in keep}
 
+def feed_xml(feed, episodes):
     items = []
     for key, e in sorted(episodes.items(), key=lambda kv: kv[1]["published"], reverse=True):
         month = datetime.strptime(e["issue"], "%Y%m").strftime("%B %Y")
@@ -107,24 +123,37 @@ def main():
     <enclosure url={quoteattr(e['url'])} length="{e['size']}" type="audio/mpeg"/>
     <itunes:duration>{e['seconds']}</itunes:duration>
   </item>""")
-
-    STATE.write_text(json.dumps(episodes, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
-    FEED.write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel>
-  <title>JW: Watchtower (Study) English</title>
+  <title>{escape(feed['title'])}</title>
   <link>https://www.jw.org/en/library/magazines/</link>
   <description>Unofficial personal feed. Links to audio hosted on jw.org.</description>
   <language>en</language>
   <itunes:author>Unofficial; audio from jw.org</itunes:author>
-  <itunes:image href="{LOGO}"/>
+  <itunes:image href="{SITE}{feed['name']}.png"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
 {chr(10).join(items)}
 </channel>
 </rss>
-""", encoding="utf-8")
-    print(f"{len(episodes)} articles in feed, {found} found on jw.org")
+"""
+
+
+def main():
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    updated = {}
+    for feed in FEEDS:
+        prefix = f"{feed['pub']}_{LANG}_"
+        mine = {k: e for k, e in state.items() if k.startswith(prefix)}
+        updated[feed["name"]] = update_episodes(feed, mine, now)
+
+    # Write only after every feed was read successfully.
+    merged = {k: e for eps in updated.values() for k, e in eps.items()}
+    STATE.write_text(json.dumps(merged, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    for feed in FEEDS:
+        Path(f"{feed['name']}.xml").write_text(feed_xml(feed, updated[feed["name"]]), encoding="utf-8")
 
 
 if __name__ == "__main__":
